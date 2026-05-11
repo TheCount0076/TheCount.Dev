@@ -1,0 +1,208 @@
+@charset "utf-8";
+/* CSS Document */
+@font-face {
+    font-family: 'Brevis';
+    src: url(Fonts/Brevis-Regular.ttf);
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+:root{
+	--bg: #000000ea;
+    --darktext: #2e2d2d;
+	--lighttextold: #d6d0d0;
+	--lighttext: #d6d0d0e3;
+	--primary: #9ADFDC;
+	--secondary: #475267;
+	--accent: #f34906;
+	--dark: #000000c7;
+	--box: #000000ea;
+}
+
+a {
+    font-size: larger;
+	color: var(--lighttext); /* Unvisited link */
+}
+a:visited {
+	color: var(--lighttext); /* Visited link */
+}
+a:hover {
+	color: var(--accent); /* Hovered link */
+}
+a:active {
+	color: var(--accent); /* Active link */
+}
+
+
+body{
+	display:block;
+    min-height: 100vh;
+	width: 100%;
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 0;
+	padding: 2%;
+	padding-top: 5px;
+	background: var(--bg);
+}
+header {
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    z-index: 1000; /* Ensure the sticky navbar stays above other content */
+	font-family: 'Orbitron', sans-serif;
+	background: var(--bg);
+	color: var(--text);
+	padding: 28px 12px;
+	text-align: center;
+}
+footer {
+	background-color:black;
+	padding: 15px;
+	margin-top: 15px;
+	color:whitesmoke;
+    place-content: bottom;
+}
+main{
+	padding: 18px 20px;
+	max-width: 1100px;
+	margin: 0 auto;
+}
+
+h1{
+	text-align: center;
+	font-family: 'Brevis', serif;
+	color: var(--lighttext);
+	font-size: clamp(3rem, 9vw, 6rem);
+	margin: 0.5rem 0;
+}
+h2{
+	font-family: 'Orbitron', sans-serif;
+	margin: 0.6rem 0 0.3rem 0;
+	color: var(--lighttext);
+	
+	font-size: clamp(1.6rem, 5vw, 2.4rem);
+}
+
+h3{
+	font-family: 'Orbitron', sans-serif;
+	margin: 0.8rem 1 0.4rem 1;
+	color: var(--lighttext);
+	text-align: center;
+}
+h4{
+	font-family: 'Orbitron', sans-serif;
+	color: var(--lighttext);
+}
+p{
+	color: var(--lighttext);
+	line-height: 1.5;
+	padding-left: 15px;
+}
+.link{
+	padding-left: 20px;
+}
+
+.navgrid{
+	display: grid;
+	width: 70vw;
+	place-self: center;
+	grid-template-columns: repeat(6, 1fr);
+	gap: 20px;
+	justify-items: center;
+	margin-top: 20px;
+}
+
+
+.horizgridofthree{
+	display: grid;
+	grid-template-columns: 25% 50% 25%;
+	gap: 20px;
+	padding: 20px;
+	justify-content: center;
+}
+
+.outerbox{
+	display: block;
+	background-color: var(--dark);
+	margin-left: auto;
+	margin-right: auto;
+	width: 90%;
+	place-self: center;
+	align-items: center;
+	padding-top: 1%;
+	padding-left: 3%;
+	padding-right: 3%;
+	padding-bottom: 1%;
+	border-radius: 30px;
+	border-color: var(--accent);
+	min-height: 100%;
+	h2{
+		color: var(--lighttext);
+		text-align: center;
+	}
+	p{
+		color: var(--lighttext);
+	}
+}
+
+.centralbox{
+	display: block;
+	background-color: var(--dark);
+	margin-left: auto;
+	margin-right: auto;
+	width: 80%;
+	place-self: center;
+	align-items: center;
+	padding-top: 1%;
+	padding-left: 3%;
+	padding-right: 3%;
+	padding-bottom: 1%;
+	border-radius: 30px;
+	border-color: var(--accent);
+	min-height: 100%;
+	h2{
+		color: var(--lighttext);
+		text-align: center;
+	}
+	p{
+		color: var(--lighttext);
+	}
+}
+
+.abgrid{
+	display: grid;
+	grid-template-columns: 46% 46%;
+	gap: 8%;
+	min-height: 80%;
+	justify-items: center;
+}
+
+.midboxsiderightgrid{
+	display: grid;
+	gap: 20px;
+	justify-items: center;
+}
+
+.midboxsiderightgridbox{
+	background-color: var(--box);
+	padding: 10px;
+	width: 100%;
+	min-height: 40%;
+	border-radius: 20px;
+}
+
+.linkbox{
+	width: 98%;
+	display: grid;
+	grid-template-columns: 10% 75%;
+	gap: 20px;
+	a{
+		place-content: center;
+	}
+}
